@@ -138,9 +138,6 @@ function App(){
                               </table>
                         </td>
                   </tr>
-
-
-
             </table>
             <table>
                   <tr>
