@@ -3,6 +3,9 @@ import { useState } from 'react';
 import whiteShortsleevedTshirt from './assets/whiteShortsleevedTshirt.jpg';
 import blackShortsleevedTshirt from './assets/blackShortsleevedTshirt.jpg';
 import blueShortsleevedTshirt from './assets/blueShortsleevedTshirt.jpg';
+import whiteSleevelessTshirt from './assets/whiteSleevelessTshirt.jpg';
+import blackSleevelessTshirt from './assets/blackSleevelessTshirt.jpg';
+import blueSleevelessTshirt from './assets/blueSleevelessTshirt.jpg';
 
 function App(){
   const [smallWhiteShortsleevedTshirtValue, setSmallWhiteShortsleevedTshirtValue] = useState(0);
@@ -138,6 +141,13 @@ function App(){
 
 
 
+            </table>
+            <table>
+                  <tr>
+                        <th><img src={whiteSleevelessTshirt} alt="White sleeveless t-shirt"/></th> 
+                        <th><img src={blackSleevelessTshirt} alt="Black sleeveless t-shirt"/></th> 
+                        <th><img src={blueSleevelessTshirt} alt="Blue sleeveless t-shirt"/></th> 
+                  </tr>
             </table>
       </div>
    </div>
