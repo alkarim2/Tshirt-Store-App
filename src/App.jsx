@@ -145,6 +145,11 @@ function App(){
                         <th><img src={blackSleevelessTshirt} alt="Black sleeveless t-shirt"/></th> 
                         <th><img src={blueSleevelessTshirt} alt="Blue sleeveless t-shirt"/></th> 
                   </tr>
+                  <tr>
+                        <td>White</td>
+                        <td>Black</td>
+                        <td>Blue</td>
+                  </tr>
             </table>
       </div>
    </div>
