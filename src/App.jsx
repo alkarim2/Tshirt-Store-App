@@ -150,6 +150,40 @@ function App(){
                         <td>Black</td>
                         <td>Blue</td>
                   </tr>
+                  <tr>
+                        <td>
+                              <table>
+                                    <tr>
+                                          <th>S</th>
+                                          <th>M</th>
+                                          <th>L</th>
+                                    </tr>
+                                     <tr>
+                                          <td>
+                                                <input
+                                                      value={smallWhiteShortsleevedTshirtValue}
+                                                      onChange={e => setSmallWhiteShortsleevedTshirtValue(e.target.value)}
+                                                      type="number"
+                                                />
+                                          </td>
+                                          <td>
+                                                <input
+                                                      value={mediumWhiteShortsleevedTshirtValue}
+                                                      onChange={e => setMediumWhiteShortsleevedTshirtValue(e.target.value)}
+                                                      type="number"
+                                                />
+                                          </td>
+                                          <td>
+                                                <input
+                                                      value={largeWhiteShortsleevedTshirtValue}
+                                                      onChange={e => setLargeWhiteShortsleevedTshirtValue(e.target.value)}
+                                                      type="number"
+                                                />
+                                          </td>
+                                    </tr>
+                              </table>
+                        </td>
+                  </tr>
             </table>
       </div>
    </div>
