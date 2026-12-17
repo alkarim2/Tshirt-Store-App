@@ -17,6 +17,9 @@ function App(){
   const [smallBlueShortsleevedTshirtValue, setSmallBlueShortsleevedTshirtValue] = useState(0);
   const [mediumBlueShortsleevedTshirtValue, setMediumBlueShortsleevedTshirtValue] = useState(0);
   const [largeBlueShortsleevedTshirtValue, setLargeBlueShortsleevedTshirtValue] = useState(0);
+  const [smallWhiteSleevelessTshirtValue, setSmallWhiteSleevelessTshirtValue] = useState(0);
+  const [mediumWhiteSleevelessTshirtValue, setMediumWhiteSleevelessTshirtValue] = useState(0);
+  const [largeWhiteSleevelessTshirtValue, setLargeWhiteSleevelessTshirtValue] = useState(0);
 
 
   return (
@@ -162,21 +165,21 @@ function App(){
                                           <td>
                                                 <input
                                                       value={smallWhiteShortsleevedTshirtValue}
-                                                      onChange={e => setSmallWhiteShortsleevedTshirtValue(e.target.value)}
+                                                      onChange={e => setSmallWhiteSleevelessTshirtValue(e.target.value)}
                                                       type="number"
                                                 />
                                           </td>
                                           <td>
                                                 <input
                                                       value={mediumWhiteShortsleevedTshirtValue}
-                                                      onChange={e => setMediumWhiteShortsleevedTshirtValue(e.target.value)}
+                                                      onChange={e => setMediumWhiteSleevelessTshirtValue(e.target.value)}
                                                       type="number"
                                                 />
                                           </td>
                                           <td>
                                                 <input
                                                       value={largeWhiteShortsleevedTshirtValue}
-                                                      onChange={e => setLargeWhiteShortsleevedTshirtValue(e.target.value)}
+                                                      onChange={e => setLargeWhiteSleevelessTshirtValue(e.target.value)}
                                                       type="number"
                                                 />
                                           </td>
