@@ -201,7 +201,7 @@ function App(){
                                      <tr>
                                           <td>
                                                 <input
-                                                      value={smallBlackShortsleevedTshirtValue}
+                                                      value={smallBlackSleevelessTshirtValue}
                                                       onChange={e => setSmallBlackSleevelessTshirtValue(e.target.value)}
                                                       type="number"
                                                 />
