@@ -20,7 +20,12 @@ function App(){
   const [smallWhiteSleevelessTshirtValue, setSmallWhiteSleevelessTshirtValue] = useState(0);
   const [mediumWhiteSleevelessTshirtValue, setMediumWhiteSleevelessTshirtValue] = useState(0);
   const [largeWhiteSleevelessTshirtValue, setLargeWhiteSleevelessTshirtValue] = useState(0);
-
+  const [smallBlackSleevelessTshirtValue, setSmallBlackSleevelessTshirtValue] = useState(0);
+  const [mediumBlackSleevelessTshirtValue, setMediumBlackSleevelessTshirtValue] = useState(0);
+  const [largeBlackSleevelessTshirtValue, setLargeBlackSleevelessTshirtValue] = useState(0);
+  const [smallBlueSleevelessTshirtValue, setSmallBlueSleevelessTshirtValue] = useState(0);
+  const [mediumBlueSleevelessTshirtValue, setMediumBlueSleevelessTshirtValue] = useState(0);
+  const [largeBlueSleevelessTshirtValue, setLargeBlueSleevelessTshirtValue] = useState(0);
 
   return (
     <div>
@@ -164,22 +169,86 @@ function App(){
                                      <tr>
                                           <td>
                                                 <input
-                                                      value={smallWhiteShortsleevedTshirtValue}
+                                                      value={smallWhiteSleevelessTshirtValue}
                                                       onChange={e => setSmallWhiteSleevelessTshirtValue(e.target.value)}
                                                       type="number"
                                                 />
                                           </td>
                                           <td>
                                                 <input
-                                                      value={mediumWhiteShortsleevedTshirtValue}
+                                                      value={mediumWhiteSleevelessTshirtValue}
                                                       onChange={e => setMediumWhiteSleevelessTshirtValue(e.target.value)}
                                                       type="number"
                                                 />
                                           </td>
                                           <td>
                                                 <input
-                                                      value={largeWhiteShortsleevedTshirtValue}
+                                                      value={largeWhiteSleevelessTshirtValue}
                                                       onChange={e => setLargeWhiteSleevelessTshirtValue(e.target.value)}
+                                                      type="number"
+                                                />
+                                          </td>
+                                    </tr>
+                              </table>
+                        </td>
+                        <td>
+                              <table>
+                                    <tr>
+                                          <th>S</th>
+                                          <th>M</th>
+                                          <th>L</th>
+                                    </tr>
+                                     <tr>
+                                          <td>
+                                                <input
+                                                      value={smallBlackShortsleevedTshirtValue}
+                                                      onChange={e => setSmallBlackSleevelessTshirtValue(e.target.value)}
+                                                      type="number"
+                                                />
+                                          </td>
+                                          <td>
+                                                <input
+                                                      value={mediumBlackSleevelessTshirtValue}
+                                                      onChange={e => setMediumBlackSleevelessTshirtValue(e.target.value)}
+                                                      type="number"
+                                                />
+                                          </td>
+                                          <td>
+                                                <input
+                                                      value={largeBlackSleevelessTshirtValue}
+                                                      onChange={e => setLargeBlackSleevelessTshirtValue(e.target.value)}
+                                                      type="number"
+                                                />
+                                          </td>
+                                    </tr>
+                              </table>
+                        </td>
+                        <td>
+                              <table>
+                                    <tr>
+                                          <th>S</th>
+                                          <th>M</th>
+                                          <th>L</th>
+                                    </tr>
+                                     <tr>
+                                          <td>
+                                                <input
+                                                      value={smallBlueSleevelessTshirtValue}
+                                                      onChange={e => setSmallBlueSleevelessTshirtValue(e.target.value)}
+                                                      type="number"
+                                                />
+                                          </td>
+                                          <td>
+                                                <input
+                                                      value={mediumBlueSleevelessTshirtValue}
+                                                      onChange={e => setMediumBlueSleevelessTshirtValue(e.target.value)}
+                                                      type="number"
+                                                />
+                                          </td>
+                                          <td>
+                                                <input
+                                                      value={largeBlueSleevelessTshirtValue}
+                                                      onChange={e => setLargeBlueSleevelessTshirtValue(e.target.value)}
                                                       type="number"
                                                 />
                                           </td>
