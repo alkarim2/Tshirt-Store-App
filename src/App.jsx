@@ -6,6 +6,7 @@ import blueShortsleevedTshirt from './assets/blueShortsleevedTshirt.jpg';
 import whiteSleevelessTshirt from './assets/whiteSleevelessTshirt.jpg';
 import blackSleevelessTshirt from './assets/blackSleevelessTshirt.jpg';
 import blueSleevelessTshirt from './assets/blueSleevelessTshirt.jpg';
+import trolley from './assets/trolley.jpg';
 
 function App(){
   const [smallWhiteShortsleevedTshirtValue, setSmallWhiteShortsleevedTshirtValue] = useState(0);
@@ -32,8 +33,10 @@ function App(){
       <div>
             <h2>T-Shirt Store</h2>
       </div>
-      <div ClassName="App-Container">         
-      
+      <div class="img-container">
+             <img src={trolley} alt="Trolley"/>
+      </div>
+      <div class="app-container">         
             <table>
                   <tr>
                         <th><img src={whiteShortsleevedTshirt} alt="White short sleeved t-shirt"/></th> 
